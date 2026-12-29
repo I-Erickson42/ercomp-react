@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://I-Erickson42.github.io/ercomp-react/sitemap.xml
