@@ -1,0 +1,118 @@
+/* Лабораторна робота №6. Налаштування Bootstrap під дизайн-специфікацію.
+   Підключається після bootstrap.min.css; значення беруться з variables.css. */
+
+:root {
+  --bs-body-bg: var(--color-bg);
+  --bs-body-color: var(--color-text);
+  --bs-body-font-family: var(--font-body);
+  --bs-body-line-height: var(--lh-body);
+  --bs-secondary-color: var(--color-muted);
+  --bs-border-color: var(--color-border);
+  --bs-border-radius: var(--radius-field);
+  --bs-border-radius-lg: var(--radius-card);
+  --bs-link-color: var(--color-accent);
+  --bs-link-hover-color: var(--color-accent-hover);
+  --bs-link-color-rgb: 47, 111, 237;
+  --bs-focus-ring-color: var(--color-focus);
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+  font-family: var(--font-title);
+  line-height: var(--lh-title);
+}
+
+h2 { font-size: var(--fs-h2-mobile); }
+.hero-title { font-size: var(--fs-h1-mobile); }
+
+/* Кнопки: акцентний колір, заокруглення та підйом при наведенні */
+.btn-primary {
+  --bs-btn-bg: var(--color-accent);
+  --bs-btn-border-color: var(--color-accent);
+  --bs-btn-hover-bg: var(--color-accent-hover);
+  --bs-btn-hover-border-color: var(--color-accent-hover);
+  --bs-btn-active-bg: var(--color-accent-active);
+  --bs-btn-active-border-color: var(--color-accent-active);
+  --bs-btn-focus-shadow-rgb: 47, 111, 237;
+  --bs-btn-border-radius: var(--radius-button);
+  --bs-btn-padding-x: var(--space-4);
+  font-weight: var(--weight-bold);
+  transition: background var(--duration) var(--ease),
+              transform var(--duration) var(--ease),
+              box-shadow var(--duration) var(--ease);
+}
+
+.btn-primary:hover {
+  transform: translateY(var(--lift));
+  box-shadow: var(--shadow-button);
+}
+
+.btn-primary:active {
+  transform: none;
+  box-shadow: none;
+}
+
+/* Навігація */
+.navbar {
+  --bs-navbar-brand-font-size: var(--fs-logo);
+  --bs-navbar-brand-color: var(--color-text);
+  --bs-navbar-brand-hover-color: var(--color-accent);
+  --bs-navbar-color: var(--color-text);
+  --bs-navbar-hover-color: var(--color-accent);
+  --bs-navbar-active-color: var(--color-accent);
+}
+
+.navbar-brand { font-weight: var(--weight-bold); }
+
+/* Картки та поля форми */
+.card {
+  --bs-card-bg: var(--color-surface);
+  --bs-card-border-radius: var(--radius-card);
+  --bs-card-spacer-x: var(--space-3);
+  --bs-card-spacer-y: var(--space-3);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-accent);
+}
+
+/* Банер: поява тексту */
+.hero-eyebrow {
+  letter-spacing: var(--tracking-wide);
+  animation: fade-up var(--anim-duration) var(--ease) both;
+}
+.hero-title { animation: fade-up var(--anim-duration) var(--ease) var(--delay-1) both; }
+.hero-text {
+  max-width: var(--text-max);
+  font-size: var(--fs-lead);
+  animation: fade-up var(--anim-duration) var(--ease) var(--delay-2) both;
+}
+.hero .btn { animation: fade-up var(--anim-duration) var(--ease) var(--delay-3) backwards; }
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(var(--appear-shift)); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Підвал */
+.site-footer { background: var(--color-text) !important; }
+.footer-copy { border-color: rgba(255, 255, 255, 0.2) !important; }
+
+@media (min-width: 768px) {
+  h2 { font-size: var(--fs-h2); }
+  .hero-title { font-size: var(--fs-h1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: var(--motion-off) !important;
+    animation-delay: var(--motion-off) !important;
+    transition-duration: var(--motion-off) !important;
+  }
+}
+
+/* Фото в картках: однакова квадратна рамка для знімків різного розміру */
+.card-img-top {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}

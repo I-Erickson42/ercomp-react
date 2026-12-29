@@ -1,0 +1,60 @@
+:root {
+  --color-bg: #F4F6F9;
+  --color-text: #1B2430;
+  --color-accent: #2F6FED;
+  --color-muted: #5B6B79;
+
+  --color-surface: #FFFFFF; 
+  --color-on-accent: #FFFFFF;               
+  --color-border: #DDE3EA;                     
+  --color-accent-hover: #1F5AD0;              
+  --color-accent-active: #194BB0;             
+  --color-focus: rgba(47, 111, 237, 0.45);    
+  --shadow-button: 0 8px 16px rgba(47, 111, 237, 0.28);
+
+  --font-title: 'PT Serif', Georgia, serif;
+  --font-body: 'PT Sans', Arial, sans-serif;
+
+  --fs-h1: 2.875rem;
+  --fs-h2: 2rem;
+  --fs-h1-mobile: 2rem;
+  --fs-h2-mobile: 1.5rem;
+  --fs-card-title: 1.25rem;
+  --fs-logo: 1.5rem;    
+  --fs-lead: 1.125rem;  
+  --fs-body: 1rem;     
+  --fs-small: 0.875rem; 
+
+  --lh-body: 1.6;
+  --lh-title: 1.2;
+  --tracking-wide: 0.15em; 
+  --weight-bold: 700;
+
+  --step: 8px;
+  --space-1: calc(var(--step) * 1);
+  --space-2: calc(var(--step) * 2);   
+  --space-3: calc(var(--step) * 3);   
+  --space-4: calc(var(--step) * 4);  
+  --space-6: calc(var(--step) * 6);  
+  --space-8: calc(var(--step) * 8);   
+
+  --container: 1200px;
+  --text-max: 560px;      
+  --header-line: 40px;       
+  --border-width: 1px;
+  --focus-width: 3px;
+  --underline: 2px;           
+  --radius-button: 24px;
+  --radius-card: 12px;
+  --radius-field: 8px;
+  --lift: -2px;               
+  --appear-shift: 24px;      
+
+  --duration: 0.25s;          
+  --ease: ease-out;
+  --anim-duration: 0.6s;  
+  --delay-1: 0.15s;
+  --delay-2: 0.3s;
+  --delay-3: 0.45s;
+  --motion-off: 0.01ms;       
+}
